@@ -6,7 +6,6 @@
 * 💻✅ developed a Chip-8 emulator in C.
 * 💻✅ developed a port scanner in C.
 * 💻✅ developed a SYN packet by Raw Socket in C. (evolve to a port scanner in some day.)
-* 💻 I will develop a **Japanese Common Password Genretor(JCPG)** soon.
 * 🛠️ Main environment: **Omarchy**.
   
 ## 🏆 Achievements
