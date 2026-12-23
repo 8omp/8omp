@@ -25,6 +25,9 @@
   <a href="https://tryhackme.com/p/8omp">
     <img src="https://img.shields.io/badge/TryHackMe-111927?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
   </a>
+  <a href="https://leetcode.com/u/8omp/">
+    <img src="https://img.shields.io/badge/LeetCode-111927?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+  </a>
 </div>
   
 ## 🛠 Tech Stack
@@ -39,6 +42,12 @@
 
 <div align="left">
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=8omp&theme=oceanic-next" alt="GitHub Streak" /></a>
+</div>
+
+<div align="left">
+  <a href="https://leetcode.com/u/8omp/">
+    <img src="https://leetcard.jacoblin.cool/8omp?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" />
+  </a>
 </div>
 
 <div align="left">
