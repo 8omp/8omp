@@ -2,17 +2,21 @@
 
 ## 👨‍💻 About Me
 
-* 🎓 Computer Science student focusing on **Low-level programming** and **Cryptography**.
-* 💻✅ developed a Chip-8 emulator in C.
-* 💻✅ developed a port scanner in C.
-* 💻✅ developed a SYN packet by Raw Socket in C. (evolve to a port scanner in some day.)
-* 🛠️ Main environment: **Omarchy**.
+- 🎓 Computer Science student focusing on **Low-level programming** and **Cryptography**.
+- 📈 Currently interested in **Finance × Low-level systems**, especially ultra-low latency engineering such as **HFT**.
+- 🧩 Focusing on **LeetCode** to sharpen algorithmic and problem-solving skills.
+- 💻✅ developed a Chip-8 emulator in C.
+- 💻✅ developed a tcp-connect port scanner in C.
+- 💻✅ developed a SYN packet by Raw Socket in C. (evolve to a port scanner in some day.)
+- 💻✅ developed a custom memory allocator in C.
+- 💻🚧 currently implementing **SHA-256** from scratch.
+- 🛠️ Main environment: **Omarchy**.
   
 ## 🏆 Achievements
 
-* 🚩 **picoCTF 2026** - Ranked **52nd in the world** (Team: **RiST**)
-* 📝 Published writeups and technical notes on **[Qiita](https://qiita.com/8omp)** and **[Zenn](https://zenn.dev/8omp)**
-* **[My website](https://8omp.github.io/)**
+- 🚩 **picoCTF 2026** - Ranked **52nd in the world** (Team: **RiST**)
+- 📝 Published writeups and technical notes on **[Qiita](https://qiita.com/8omp)** and **[Zenn](https://zenn.dev/8omp)**
+- **[My website](https://8omp.github.io/)**
 
 <div align="left">
   <a href="https://profile.hackthebox.com/profile/019cc133-65f2-700e-8b74-65c260359806">
